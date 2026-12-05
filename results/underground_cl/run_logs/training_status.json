@@ -1,0 +1,65 @@
+{
+    "RobotAgent": {
+        "checkpoints": [
+            {
+                "steps": 499992,
+                "file_path": "results\\underground_cl\\RobotAgent\\RobotAgent-499992.onnx",
+                "reward": null,
+                "creation_time": 1796000127.9027355,
+                "auxillary_file_paths": [
+                    "results\\underground_cl\\RobotAgent\\RobotAgent-499992.pt"
+                ]
+            },
+            {
+                "steps": 999924,
+                "file_path": "results\\underground_cl\\RobotAgent\\RobotAgent-999924.onnx",
+                "reward": 2.3796430250658887,
+                "creation_time": 1796002604.1179388,
+                "auxillary_file_paths": [
+                    "results\\underground_cl\\RobotAgent\\RobotAgent-999924.pt"
+                ]
+            },
+            {
+                "steps": 1499944,
+                "file_path": "results\\underground_cl\\RobotAgent\\RobotAgent-1499944.onnx",
+                "reward": null,
+                "creation_time": 1796005103.607045,
+                "auxillary_file_paths": [
+                    "results\\underground_cl\\RobotAgent\\RobotAgent-1499944.pt"
+                ]
+            },
+            {
+                "steps": 1999987,
+                "file_path": "results\\underground_cl\\RobotAgent\\RobotAgent-1999987.onnx",
+                "reward": null,
+                "creation_time": 1796007505.8607345,
+                "auxillary_file_paths": [
+                    "results\\underground_cl\\RobotAgent\\RobotAgent-1999987.pt"
+                ]
+            },
+            {
+                "steps": 2432186,
+                "file_path": "results\\underground_cl\\RobotAgent\\RobotAgent-2432186.onnx",
+                "reward": 1.018726885318756,
+                "creation_time": 1796009604.8394296,
+                "auxillary_file_paths": [
+                    "results\\underground_cl\\RobotAgent\\RobotAgent-2432186.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 2432186,
+            "file_path": "results\\underground_cl\\RobotAgent.onnx",
+            "reward": 1.018726885318756,
+            "creation_time": 1796009604.8394296,
+            "auxillary_file_paths": [
+                "results\\underground_cl\\RobotAgent\\RobotAgent-2432186.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.8.0+cpu"
+    }
+}

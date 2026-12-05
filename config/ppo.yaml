@@ -3,9 +3,9 @@ behaviors:
     trainer_type: ppo
 
     hyperparameters:
-      buffer_size: 8192
-      batch_size: 512
-      learning_rate: 0.0002
+      buffer_size: 4096
+      batch_size: 256
+      learning_rate: 0.0001
       beta: 0.005
       epsilon: 0.2
       lambd: 0.95
@@ -23,5 +23,5 @@ behaviors:
         strength: 1.0
 
     time_horizon: 128
-    max_steps: 90000000
+    max_steps: 120000000
     summary_freq: 10000
