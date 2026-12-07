@@ -3,7 +3,7 @@ behaviors:
     trainer_type: ppo
 
     hyperparameters:
-      buffer_size: 4096
+      buffer_size: 8192
       batch_size: 256
       learning_rate: 0.0001
       beta: 0.005
@@ -23,31 +23,5 @@ behaviors:
         strength: 1.0
 
     time_horizon: 128
-    max_steps: 120000000
-    summary_freq: 100000
-
-environment_parameters:
-  route_difficulty:
-    curriculum:
-      - name: Easy
-        completion_criteria:
-          measure: reward
-          behavior: RobotAgent
-          signal_smoothing: true
-          min_lesson_length: 100000
-          threshold: 15.0
-          require_reset: true
-        value: 0.0
-
-      - name: Medium
-        completion_criteria:
-          measure: reward
-          behavior: RobotAgent
-          signal_smoothing: true
-          min_lesson_length: 100000
-          threshold: 20.0
-          require_reset: true
-        value: 1.0
-
-      - name: Hard
-        value: 2.0
+    max_steps: 60000000
+    summary_freq: 50000
