@@ -26,6 +26,3 @@ behaviors:
     time_horizon: 128
     max_steps: 120000000
     summary_freq: 10000
-
-torch_settings:
-  device: cuda
