@@ -622,6 +622,7 @@ dependencies = [
     { name = "mlagents" },
     { name = "onnxscript" },
     { name = "setuptools" },
+    { name = "tensorboard" },
     { name = "torch", version = "2.8.0", source = { registry = "https://download.pytorch.org/whl/cpu" }, marker = "sys_platform == 'darwin'" },
     { name = "torch", version = "2.8.0+cpu", source = { registry = "https://download.pytorch.org/whl/cpu" }, marker = "sys_platform != 'darwin'" },
 ]
@@ -631,6 +632,7 @@ requires-dist = [
     { name = "mlagents", specifier = "==1.1.0" },
     { name = "onnxscript", specifier = ">=0.1.0.dev20240413" },
     { name = "setuptools", specifier = "<81" },
+    { name = "tensorboard", specifier = ">=2.20.0" },
     { name = "torch", specifier = "==2.8.0", index = "https://download.pytorch.org/whl/cpu" },
 ]
 

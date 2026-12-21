@@ -11,6 +11,7 @@ dependencies = [
     "mlagents==1.1.0",
     "onnxscript>=0.1.0.dev20240413",
     "setuptools<81",
+    "tensorboard>=2.20.0",
     "torch==2.8.0",
 ]
 
